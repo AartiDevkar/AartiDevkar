@@ -1,8 +1,8 @@
 ### Aarti Devkar
 
-I build the systems behind the scenes — automation, CRM, and AI — currently at Hunger Inc Hospitality, across Bombay Sweet Shop, O Pedro, and Veronica's.
+I build the systems behind the scenes - automation, CRM, and AI — currently at Hunger Inc.
 
-Outside of work: light classical vocals, painting, yoga, and way too many plants.
+Outside of work: music, painting, yoga, and travelling.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
