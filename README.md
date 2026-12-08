@@ -23,4 +23,4 @@ Outside of work: music, painting, yoga, and travelling.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![AI/ML](https://img.shields.io/badge/AI%2FML-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/aarti-devkar-86442a230/) · aarti.devkar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/aarti-devkar-86442a230/) · aartideokar2003@gmail.com
