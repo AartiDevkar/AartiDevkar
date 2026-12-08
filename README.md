@@ -1,26 +1,26 @@
 ### Aarti Devkar
 
-I work on business systems, automation, and AI implementation.
+I build the systems behind the scenes — automation, CRM, and AI — currently at Hunger Inc Hospitality, across Bombay Sweet Shop, O Pedro, and Veronica's.
 
-**Now** — AI & CRM Associate at Hunger Inc Hospitality (Bombay Sweet Shop, O Pedro, Veronica's). I look for where an AI solution is actually worth building inside the business, then own that project end to end — scoping it, building it, and working with internal teams and vendors (like Superleap) to get it running the way the business actually needs it to.
+Outside of work: light classical vocals, painting, yoga, and way too many plants.
 
-**Earlier** — two years as a Data & Analytics Engineer, mostly inside BigQuery: SQL and reporting, CRM systems (Zoho, LeadSquared), Looker Studio dashboards, and automation with n8n, Make.com, and Google Apps Script — built for sales, marketing, and ops teams to use without waiting on someone to pull a report.
-
----
-
-**Selected work**
-
-- **Boondi** — the AI customer-service bot for Bombay Sweet Shop. I built the reporting around it: daily performance reports, call-intent analysis, chat-handoff tracking — to see where it's actually working and where it isn't.
-- **Sales Intelligence Platform** — BigQuery-backed, five-table schema, with automated AI briefings delivered over email and WhatsApp.
-- **CRM implementation** — working with Superleap to rebuild CRM flows end to end, from lead intake through to deal/revenue attribution.
-- **CX Live Tracker** — a live dashboard (Vercel + Upstash Redis) for tracking customer experience metrics in near real time.
-
-**Tools I use regularly**
-
-SQL · BigQuery · Google Apps Script · Looker Studio · n8n / Make.com · CRM platforms (Superleap, Zoho, LeadSquared) · AI/LLM integration
-
----
-
-B.Sc. Computer Science, Ramnarain Ruia College. Google Data Analytics & AWS Cloud Practitioner certified.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![AI/ML](https://img.shields.io/badge/AI%2FML-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 [LinkedIn](https://www.linkedin.com/in/aarti-devkar-86442a230/) · aarti.devkar@gmail.com
